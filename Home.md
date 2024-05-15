@@ -4,17 +4,17 @@ idk what to write here tho
 
 ## Teamroles
 
-Flavia - Teamworker & resource investigator
-Jitse - Implementer & Completer Finisher
-Angelica - Completer Finisher & Plant
-Eline - Shaper & Teamworker
-Britt - Teamworker
+* Flavia - Teamworker & resource investigator
+* Jitse - Implementer & Completer Finisher
+* Angelica - Completer Finisher & Plant
+* Eline - Shaper & Teamworker
+* Britt - Teamworker
 
 
 ## 16 Personalities Test Result
 
-Flavia - Protagonist (ENFJ-A)
-Jitse - Logistician (ISTJ-T)
-Angelica - 
-Eline - 
-Britt - 
+* Flavia - Protagonist (ENFJ-A)
+* Jitse - Logistician (ISTJ-T)
+* Angelica - 
+* Eline - 
+* Britt - 
