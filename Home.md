@@ -15,6 +15,6 @@ _idk what to write here tho, but enjoy_
 
 * Flavia - Protagonist (ENFJ-A)
 * Jitse - Logistician (ISTJ-T)
-* Angelica - 
+* Angelica - Defender (ISFJ-T)
 * Eline - 
 * Britt - 
