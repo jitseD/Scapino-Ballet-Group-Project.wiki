@@ -9,7 +9,7 @@ Britt - Teamworker
 
 ## 16 Personalities Test Result
 
-Flavia - 
+Flavia - Protagonist (ENFJ-A)
 Jitse - Logistician (ISTJ-T)
 Angelica - 
 Eline - 
