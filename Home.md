@@ -13,7 +13,7 @@ _idk what to write here tho, but enjoy_
 
 ## 16 Personalities Test Result
 
-* Flavia - Protagonist (ENFJ-A)
+* Flavia - Commander (ENTJ-A)
 * Jitse - Logistician (ISTJ-T)
 * Angelica - Defender (ISFJ-T)
 * Eline - Protagonist (ENFJ-T)
