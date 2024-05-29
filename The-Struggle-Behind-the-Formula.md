@@ -26,43 +26,36 @@ But little did I know, it wouldn't be this easy ...
 With this step by step guide, it was very easy to convert it to code.
 
 ```js
+// clientA and clientB have info about screenHeight and screenWidth
+// swipeA and swipeB have info about the swipe event, like the end position of the swipe (deltaX, deltaY)
 
-clientA = {
-    screenHeight: ,
-    screenWidth: ,
+const calculateRelativePositions = (clientA, clientB, swipeA, swipeB) => {
+    const centerX_A = clientA.screenWidth / 2;
+    const centerY_A = clientA.screenHeight / 2;
+    const centerX_B = clientB.screenWidth / 2;
+    const centerY_B = clientB.screenHeight / 2;
+
+    // Step 1: Overlap screens completely
+    // this is the initial assumption
+
+    // Step 2: Move screen B by the distance between swipe A’s location and center position of screen A
+    let newPosX = swipeA.deltaX - centerX_A;
+    let newPosY = swipeA.deltaY - centerY_A;
+
+    // Step 3: Rotate screen B by the difference of the two devices’ directions
+    const angleDifference = swipeB.direction - swipeA.direction;
+    const angleInRadians = angleDifference * (Math.PI / 180);
+
+    // Rotate screen B around its center (rotation transformation)
+    const rotatedPosX = newPosX * Math.cos(angleInRadians) - newPosY * Math.sin(angleInRadians);
+    const rotatedPosY = newPosX * Math.sin(angleInRadians) + newPosY * Math.cos(angleInRadians);
+
+    // Step 4: Move screen B further by the distance between the location of swipe on screen B and center position of screen B
+    const finalPosX = rotatedPosX + swipeB.deltaX - centerX_B;
+    const finalPosY = rotatedPosY + swipeB.deltaY - centerY_B;
+
+    return { posX: finalPosX_B, posY: finalPosY_B, rotation: angleDifference };
 };
-clientB = {
-    screenHeight: ,
-    screenWidth: ,
-};
-
-    const calculateRelativePositions = (clientA, clientB, swipeA, swipeB) => {
-        const centerX_A = clientA.screenWidth / 2;
-        const centerY_A = clientA.screenHeight / 2;
-        const centerX_B = clientB.screenWidth / 2;
-        const centerY_B = clientB.screenHeight / 2;
-
-        // Step 1: Overlap screens completely
-        // this is the initial assumption
-
-        // Step 2: Move screen B by the distance between swipe A’s location and center position of screen A
-        let newPosX = swipeA.deltaX - centerX_A;
-        let newPosY = swipeA.deltaY - centerY_A;
-
-        // Step 3: Rotate screen B by the difference of the two devices’ directions
-        const angleDifference = swipeB.direction - swipeA.direction;
-        const angleInRadians = angleDifference * (Math.PI / 180);
-
-        // Rotate screen B around its center (rotation transformation)
-        const rotatedPosX = newPosX * Math.cos(angleInRadians) - newPosY * Math.sin(angleInRadians);
-        const rotatedPosY = newPosX * Math.sin(angleInRadians) + newPosY * Math.cos(angleInRadians);
-
-        // Step 4: Move screen B further by the distance between the location of swipe on screen B and center position of screen B
-        const finalPosX = rotatedPosX + swipeB.deltaX - centerX_B;
-        const finalPosY = rotatedPosY + swipeB.deltaY - centerY_B;
-
-        return { posX: finalPosX_B, posY: finalPosY_B, rotation: angleDifference };
-    };
 ```
 
 ### Rotating the Screens
