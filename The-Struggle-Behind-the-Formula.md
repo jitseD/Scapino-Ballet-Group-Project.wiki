@@ -19,5 +19,5 @@ But little did I know, it wouldn't be this easy ...
 The formula seems easy and logic
 
 ![swipes](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/61ad5b5b-3d79-4f74-8b17-0d736c4faf06)
+![step by step](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/b4b124ca-5772-455e-a3ed-19c9921b5406)
 
-![step by step](https://www.researchgate.net/profile/Takashi-Ohta/publication/261513473/figure/fig4/AS:299933862252548@1448521213433/Process-to-determine-relative-screen-coordinates.png)
