@@ -4,8 +4,10 @@ For our project, we wanted implement a multi-device interaction by connecting mu
 
 * [JuxtaPinch](https://vbn.aau.dk/ws/portalfiles/portal/201676973/Kjeldskov_C79.pdf)
 * [An Interface That Relates Applications on Multiple Touch-Screen by ‘Pinching’ Gesture](https://www.researchgate.net/publication/261513473_Pinch_An_Interface_That_Relates_Applications_on_Multiple_Touch-Screen_by_'Pinching'_Gesture)
+> * blob
 
 Both papers approached the positioning of the screens in the same way. After reading their methods, it seemed very clear how everything worked. In just 4 "simple" steps the screens would be positioned correctly.
+
 
 ## Step by Step
 
@@ -57,5 +59,8 @@ const calculateRelativePositions = (clientA, clientB, swipeA, swipeB) => {
     return { posX: finalPosX_B, posY: finalPosY_B, rotation: angleDifference };
 };
 ```
+
+However there were two parts of the code that weren't correct.
+
 
 ### Rotating the Screens
