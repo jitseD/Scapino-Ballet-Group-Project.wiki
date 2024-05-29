@@ -5,7 +5,7 @@ For our project, we wanted implement a multi-device interaction by connecting mu
 
 Both papers approached the positioning of the screens in the same way. After reading their methods, it seemed very clear how everything worked. In just 4 "simple" steps the screens would be positioned correctly.
 
-## Step by Step
+# Step by Step
 
 The formula seems easy and logic.
 
@@ -19,7 +19,7 @@ The formula seems easy and logic.
 
 But little did I know, it wouldn't be this easy ...
 
-## Two Problems ...
+# Two Problems ...
 
 With this step by step guide, it was very easy to convert it to code.
 
@@ -59,6 +59,6 @@ const calculateRelativePositions = (clientA, clientB, swipeA, swipeB) => {
 
 However there were two parts of the code that weren't correct, being step 3 and step 4.
 
-### Rotating the Screens
+## Rotating the Screens
 
 TBC ...
