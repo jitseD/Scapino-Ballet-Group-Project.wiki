@@ -7,7 +7,6 @@ For our project, we wanted implement a multi-device interaction by connecting mu
 
 Both papers approached the positioning of the screens in the same way. After reading their methods, it seemed very clear how everything worked. In just 4 "simple" steps the screens would be positioned correctly.
 
-
 ## Step by Step
 
 The formula seems easy and logic.
@@ -17,10 +16,8 @@ The formula seems easy and logic.
 3. rotate screen B by the difference of the two devices’ directions
 4. move screen B further by the distance between swipe B’s location and screen B’s center position
 
-
 ![swipes](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/61ad5b5b-3d79-4f74-8b17-0d736c4faf06)
 ![step by step](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/b4b124ca-5772-455e-a3ed-19c9921b5406)
-
 
 But little did I know, it wouldn't be this easy ...
 
@@ -49,9 +46,10 @@ const calculateRelativePositions = (clientA, clientB, swipeA, swipeB) => {
     const angleDifference = swipeB.direction - swipeA.direction;
     const angleInRadians = angleDifference * (Math.PI / 180);
 
-    // Rotate screen B around its center (rotation transformation)
-    const rotatedPosX = newPosX * Math.cos(angleInRadians) - newPosY * Math.sin(angleInRadians);
-    const rotatedPosY = newPosX * Math.sin(angleInRadians) + newPosY * Math.cos(angleInRadians);
+    // Rotate screen B around its center
+    // 2D rotation transformation goniometry formula
+    const rotatedPosX = (newPosX - centerX_B) * Math.cos(angleInRadians) - (newPosY - centerY_B) * Math.sin(angleInRadians) + centerX_B;
+    const rotatedPosY = (newPosX - centerX_B) * Math.sin(angleInRadians) + (newPosY - centerY_B) * Math.cos(angleInRadians) + centerY_B;
 
     // Step 4: Move screen B further by the distance between the location of swipe on screen B and center position of screen B
     const finalPosX = rotatedPosX + swipeB.deltaX - centerX_B;
@@ -63,5 +61,6 @@ const calculateRelativePositions = (clientA, clientB, swipeA, swipeB) => {
 
 However there were two parts of the code that weren't correct, being step 3 and step 4.
 
-
 ### Rotating the Screens
+
+TBC ...
