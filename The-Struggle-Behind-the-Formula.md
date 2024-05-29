@@ -26,10 +26,15 @@ But little did I know, it wouldn't be this easy ...
 With this step by step guide, it was very easy to convert it to code.
 
 ```js
-    clientA = {
-        screenHeight: 
-        screen width: 
-    };
+
+clientA = {
+    screenHeight: ,
+    screenWidth: ,
+};
+clientB = {
+    screenHeight: ,
+    screenWidth: ,
+};
 
     const calculateRelativePositions = (clientA, clientB, swipeA, swipeB) => {
         const centerX_A = clientA.screenWidth / 2;
