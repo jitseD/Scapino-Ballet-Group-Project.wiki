@@ -7,17 +7,18 @@ For our project, we wanted implement a multi-device interaction by connecting mu
 
 After reading through these papers, it seemed very clear how everything worked. In just 4 "simple" steps you would have the screens positioned as they are in real life.
 
+## Step by Step
+
+The formula seems easy and logic.
+
 1. position screens A and B as overlapping completely
 2. move screen B by the distance between swipe A’s location and screen A’scenter position
 3. rotate screen B by the diﬀerence of the two devices’ directions
 4. move screen B further by the distance between swipe B’s location and screen B’s center position
 
-But little did I know, it wouldn't be this easy ...
-
-## A break down of the steps
-
-The formula seems easy and logic
-
 ![swipes](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/61ad5b5b-3d79-4f74-8b17-0d736c4faf06)
 ![step by step](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/b4b124ca-5772-455e-a3ed-19c9921b5406)
 
+But little did I know, it wouldn't be this easy ...
+
+## Two Problems ...
