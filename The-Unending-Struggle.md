@@ -4,7 +4,7 @@ The main concept of this project was trying to create one big interactive screen
 
 ## Research - What I expected
 
-Before doing some research, I had no idea of how to start connecting multiple phones together. Luckily I found two papers explaining the concept in a similar 4 step approached. With a simple pinching gesture and a bit of calculations, you would have the exact positions of the screens. In fact this is how simple the principle is, or at least for the very basic ...
+Before doing some research, I had no idea of how to start connecting multiple phones together. Luckily I found two papers [1] [2] explaining the concept in a similar 4 step approached. With a simple pinching gesture and a bit of calculations, you would have the exact positions of the screens. In fact this is how simple the principle is, or at least for the very basic ...
 
 ![image](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/a048b421-e101-49de-981e-80e41535a5ff)
 
@@ -40,16 +40,36 @@ Combining these steps with the steps I already did before seemed too much useles
 1. place screenA and screenB on the origin point
 2. move, screenB, rotate and move again
 3. move screen B by the distance between swipe A’s location and the center of it's screen
-4. move screen B further by the distance between swipe B’s location and the center of it's screen
+4. move screen B by the distance between swipe B’s location and the center of it's screen
 
 With this I had a first problem tackled, only a few more to go.
 
-Another problem with rotations is that once you rotate, the x and y coordinates needs to switch
+Another problem with rotations is that once you rotate, the x and y values need to change with the following rotation rule [3].
+
+* 90° rotation: (𝑥,𝑦) => (𝑦,−𝑥)
+* 180° rotation: (𝑥,𝑦) => (−𝑥,−𝑦)
+* 270° rotation: (𝑥,𝑦) => (−𝑦,𝑥)
+
+![calculations](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/cebd86a2-49b8-4e24-9dc8-af570bdfe1df)
 
 
+So by now the simple 4 step formula turned into the following:
 
+1. place screenA and screenB on the origin point
+2. **move, screenB, rotate and move again**
+3. move screen B by the distance between swipe A’s location and the center of it's screen
+4. move screen B by the distance between swipe B’s location and the center of it's screen **keeping in mind the rotation rule**
+
+This was only to connect two screen, with the same size, where screenA has a rotation of 0°. Once you start combining multiple screens, you need to keep in mind the rotation of screenA as well and also apply the rotation rule to those calculations.
+
+![June 18 Photo](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/d1883dde-599b-4f86-9a06-fc7c4a297562)
+
+After all these calculations their were only a few small bugs to fix to get the perfect relative positioning of multiple screens.
+
+And so the unending struggle came to an end.
 
 ## Bibliography
 
 [1] [JuxtaPinch](https://vbn.aau.dk/ws/portalfiles/portal/201676973/Kjeldskov_C79.pdf)
 [2] [An Interface That Relates Applications on Multiple Touch-Screen by ‘Pinching’ Gesture](https://www.researchgate.net/publication/261513473_Pinch_An_Interface_That_Relates_Applications_on_Multiple_Touch-Screen_by_'Pinching'_Gesture)
+[3] [Rotation[(https://www.mometrix.com/academy/rotation/?nab=1)
