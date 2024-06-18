@@ -1,23 +1,31 @@
-For our project, we wanted implement a multi-device interaction by connecting multiple screens together to create one big screen. After some research we found some papers on this matter.
+# The Unending Struggle
 
-* [JuxtaPinch](https://vbn.aau.dk/ws/portalfiles/portal/201676973/Kjeldskov_C79.pdf)
-* [An Interface That Relates Applications on Multiple Touch-Screen by ‘Pinching’ Gesture](https://www.researchgate.net/publication/261513473_Pinch_An_Interface_That_Relates_Applications_on_Multiple_Touch-Screen_by_'Pinching'_Gesture)
+The main concept of this project was trying to create one big interactive screen, consisting of multiple smartphones. After some quick research, this idea seemed really easy and doable. However, it was much harder then expected.
 
-Both papers approached the positioning of the screens in the same way. After reading their methods, it seemed very clear how everything worked. In just 4 "simple" steps the screens would be positioned correctly.
+## Research
 
-# Step by Step
+Before doing some research, I had no idea of how to start connecting multiple phones together. Luckily I found two papers explaining the concept in a similar 4 step approached. With a simple pinching gesture and a bit of calculations, you would have the exact positions of the screens. In fact this is how simple the principle is, or at least for the very basic ...
 
-The formula seems easy and logic.
+![image](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/f77a3947-822b-47d9-9afe-b73d872fe335)
+
+The formula is the following
 
 1. position screens A and B as overlapping completely
 2. move screen B by the distance between swipe A’s location and screen A’s center position
 3. rotate screen B by the difference of the two devices’ directions
 4. move screen B further by the distance between swipe B’s location and screen B’s center position
 
+![image](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/c2ade736-1a13-4063-ad56-9ce818189656)
+![image](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/2c448262-a733-4514-938c-f59b21ec5201)
+
+
+
 ![swipes](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/61ad5b5b-3d79-4f74-8b17-0d736c4faf06)
 ![step by step](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/b4b124ca-5772-455e-a3ed-19c9921b5406)
 
 But little did I know, it wouldn't be this easy ...
+
+## The Problems
 
 # Two Problems ...
 
@@ -62,3 +70,9 @@ However there were two parts of the code that weren't correct, being step 3 and 
 ## Rotating the Screens
 
 TBC ...
+
+
+## Bibliography
+
+[1] [JuxtaPinch](https://vbn.aau.dk/ws/portalfiles/portal/201676973/Kjeldskov_C79.pdf)
+[2] [An Interface That Relates Applications on Multiple Touch-Screen by ‘Pinching’ Gesture](https://www.researchgate.net/publication/261513473_Pinch_An_Interface_That_Relates_Applications_on_Multiple_Touch-Screen_by_'Pinching'_Gesture)
