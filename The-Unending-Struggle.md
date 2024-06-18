@@ -21,7 +21,30 @@ The formula is the following
 
 ## The Process - How it actually went
 
-With these four steps in mind I started on my project by setting up the socket server. I also started of by using Hammer.js to detect the pinching / swiping gestures since, that's how they did it in their research as well.
+With these four steps in mind I started on my project by setting up the socket server. I also started of by using Hammer.js to detect the pinching / swiping gestures since, that's how they did it in their research as well. I ended up switching to mouse and touch events for this, since this it was easier to work with.
+
+Once i had the swipe events on the phones, all i had to do was sent the event data to the server do the 4 step formula and I would have the relative positions to on another. Or so I though ...
+
+The problem with the given formula is that it's very wage and leaves out some of very important information, like rotations.
+
+The first problem I occurred was related to rotating screenB. The thing with rotations in a coordinate plane is that you can't just rotate around any point you want, you will always rotate around the origin point. So in order to rotate screenB around it's center point i would have to follow these steps:
+
+1. more screenB so that it's center is right on top of the origin point
+2. rotate screenB
+2. move screenB back so that it's center point is at the same spot at it was before
+
+![image](https://github.com/jitseD/Scapino-Ballet-Group-Project/assets/146073513/9283a92b-dd22-48f3-bf2c-60c3707da31d)
+
+Combining these steps with the steps I already did before seemed too much useless work. First move screenB, then moving it back, rotating it, and then moving it back, so instead I switch up the formula: 
+
+1. place screenA and screenB on the origin point
+2. move, screenB, rotate and move again
+3. move screen B by the distance between swipe A’s location and the center of it's screen
+4. move screen B further by the distance between swipe B’s location and the center of it's screen
+
+With this I had a first problem tackled, only a few more to go.
+
+Another problem with rotations is that once you rotate, the x and y coordinates needs to switch
 
 
 
