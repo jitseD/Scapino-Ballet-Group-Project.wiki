@@ -1,6 +1,12 @@
 # Welcome to our GitHub Project
 
-_idk what to write here tho, but enjoy_
+## Contributions
+
+- **Flavia**: UX & Design
+- **Britt**: UX & Design (Lead Designer)
+- **Angelica**: UX & Design & HTML Development
+- **Eline**: UX & Design (Lead Designer)
+- **Jitse**: UX & Design & Development (Lead Developer)
 
 ## Teamroles
 
